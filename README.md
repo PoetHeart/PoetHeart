@@ -8,6 +8,8 @@ I’m **Alec**, a master’s student at Lingnan University in Hong Kong. I build
 
 ## 旅途作品录 · Selected Works
 
+点击示意动画，查看原始界面和项目素材。 · _Select a preview to see screenshots and project artwork._
+
 ### [Transter](https://github.com/PoetHeart/transter) · macOS 翻译工具
 
 Look up a word without leaving the document, translate a region of the screen, or follow a video with live bilingual subtitles.
@@ -15,7 +17,7 @@ Look up a word without leaving the document, translate a region of the screen, o
 读文档时，鼠标悬停就能查词。Transter 优先读取应用中的文字，遇到图片再用 Vision OCR 识别。在 [v1.2.0 的一项测试](https://github.com/PoetHeart/transter/releases/tag/v1.2.0)中，对同一张合成截图连续查词 6 次，只调用了 1 次 OCR。
 
 <p align="center">
-  <a href="https://poetheart.github.io/#transter"><img src="https://raw.githubusercontent.com/PoetHeart/PoetHeart.github.io/main/assets/previews/transter-settings.jpg" width="540" alt="Transter · 翻译引擎与 macOS 权限设置预览 / Translation engine and permissions" /></a>
+  <a href="https://poetheart.github.io/#transter-preview"><img src="https://raw.githubusercontent.com/PoetHeart/PoetHeart.github.io/main/assets/previews/plates/transter.svg" width="720" alt="Transter · 悬停查词与双语字幕示意 / Word lookup and bilingual subtitles" /></a>
 </p>
 
 [Download DMG](https://github.com/PoetHeart/transter/releases/latest) · [English guide](https://github.com/PoetHeart/transter/blob/main/README.en.md) · [界面预览](https://poetheart.github.io/#transter)
@@ -27,7 +29,7 @@ Ask your Stardew Valley teammate to buy seeds. Before spending any gold, it chec
 「帮我买 20 包防风草种子。」C# 模组读取游戏状态，语言模型提出计划，Python 后端在执行前[核对购买条件](https://github.com/PoetHeart/farmguard-stardew/blob/b5d92cad02da12f0993668ecd5063c6cdbaeb24e/brain/world_state.py#L364-L412)。如果计划不符合条件，模型可以再试一次。仍未通过就跳过这笔交易。
 
 <p align="center">
-  <a href="https://poetheart.github.io/#farmguard"><img src="https://raw.githubusercontent.com/PoetHeart/PoetHeart.github.io/main/assets/previews/farmguard-anim.gif" width="540" alt="FarmGuard · 大肥鱼的行走动画与采购对话 / Walking animation and in-game shopping dialogue" /></a>
+  <a href="https://poetheart.github.io/#farmguard-preview"><img src="https://raw.githubusercontent.com/PoetHeart/PoetHeart.github.io/main/assets/previews/plates/farmguard.svg" width="720" alt="FarmGuard · 大肥鱼在农场行走与采购对话示意 / A walk on the farm and a sample seed order" /></a>
 </p>
 
 [Download ZIP](https://github.com/PoetHeart/farmguard-stardew/releases/latest) · [Validation tests](https://github.com/PoetHeart/farmguard-stardew/blob/b5d92cad02da12f0993668ecd5063c6cdbaeb24e/brain/test_brain.py#L136-L143) · [动作与流程](https://poetheart.github.io/#farmguard)
@@ -37,3 +39,17 @@ Ask your Stardew Valley teammate to buy seeds. Before spending any gold, it chec
 - **[MacIsland](https://github.com/PoetHeart/MacIsland)** — Drag a window to the top of your Mac display to snap it into place. [分屏与连接面板](https://poetheart.github.io/#macisland)
 - **[GPT-Assistant](https://github.com/PoetHeart/GPT-Assistant)** — A desktop pet that types while Codex works and looks up when it needs your input. [桌宠动作预览](https://poetheart.github.io/#gpt-assistant)
 - **[501busweb](https://github.com/PoetHeart/501busweb)** — Live arrivals for Hong Kong’s B3A bus to Shenzhen Bay Port. [查看接下来三班车](https://poetheart.github.io/501busweb/)
+
+<details>
+  <summary>展开三项演示 · View three illustrated demos</summary>
+
+  <p align="center">
+    <a href="https://poetheart.github.io/#macisland-preview"><img src="https://raw.githubusercontent.com/PoetHeart/PoetHeart.github.io/main/assets/previews/plates/macisland.svg" width="720" alt="MacIsland · 拖动窗口贴合左半屏 / Drag a window to snap it left" /></a>
+  </p>
+  <p align="center">
+    <a href="https://poetheart.github.io/#gpt-assistant-preview"><img src="https://raw.githubusercontent.com/PoetHeart/PoetHeart.github.io/main/assets/previews/plates/gpt-assistant.svg" width="720" alt="GPT-Assistant · Codex 工作时桌宠敲键 / Chibi typing loop" /></a>
+  </p>
+  <p align="center">
+    <a href="https://poetheart.github.io/#501busweb-preview"><img src="https://raw.githubusercontent.com/PoetHeart/PoetHeart.github.io/main/assets/previews/plates/501busweb.svg" width="720" alt="501busweb · B3A 往深圳湾口岸，三班到站时间为示例 / Three sample B3A arrival times" /></a>
+  </p>
+</details>
