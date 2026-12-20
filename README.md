@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://poetheart.github.io/"><img src="https://raw.githubusercontent.com/PoetHeart/PoetHeart/main/assets/alec-cloudworks.jpg" width="100%" alt="Alec · @PoetHeart · Native macOS Apps and AI Agents · Open portfolio" /></a>
+  <a href="https://poetheart.github.io/"><img src="https://raw.githubusercontent.com/PoetHeart/PoetHeart/main/assets/alec-skyrail-dawn.jpg" width="100%" alt="Alec · @PoetHeart · Native macOS Apps and AI Agents · Open portfolio" /></a>
 </p>
 
 I’m **Alec**, a master’s student at Lingnan University in Hong Kong. I build native macOS apps in Swift and AI teammates in Python and C#.
