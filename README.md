@@ -36,7 +36,7 @@ Ask your Stardew Valley teammate to buy seeds. Before spending any gold, it chec
 
 ## 其他作品 · More Projects
 
-- **[MacIsland](https://github.com/PoetHeart/MacIsland)** — Drag a window to the top of your Mac display to snap it into place. [分屏与连接面板](https://poetheart.github.io/#macisland)
+- <a href="https://github.com/PoetHeart/MacIsland"><img src="https://raw.githubusercontent.com/PoetHeart/MacIsland/main/docs/assets/macisland-icon.png" width="26" height="26" align="center" alt="" /> <strong>MacIsland</strong></a> — Snap windows at the top of your screen and manage Wi-Fi and Bluetooth from the menu bar. [分屏与连接面板](https://poetheart.github.io/#macisland) · [下载 DMG](https://github.com/PoetHeart/MacIsland/releases/latest)
 - **[GPT-Assistant](https://github.com/PoetHeart/GPT-Assistant)** — A desktop pet that types while Codex works and looks up when it needs your input. [桌宠动作预览](https://poetheart.github.io/#gpt-assistant)
 - **[501busweb](https://github.com/PoetHeart/501busweb)** — Live arrivals for Hong Kong’s B3A bus to Shenzhen Bay Port. [查看接下来三班车](https://poetheart.github.io/501busweb/)
 
